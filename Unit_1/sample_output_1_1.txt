@@ -1,0 +1,70 @@
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 1
+Enter a number: 12
+12 is not a prime number.
+Prime factors: [2, 2, 3]
+
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 2
+Enter a number: 153
+Armstrong: Yes
+Palindrome: No
+
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 3
+First number: 12
+Second number: 18
+GCD = 6, LCM = 36
+
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 4
+Number of rows: 5
+    1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5 
+
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 5
+This option is reserved for a future update.
+
+===== NUMBER SUITE =====
+1. Prime factors & prime check
+2. Armstrong & Palindrome check
+3. GCD / LCM
+4. Numeric pyramid pattern
+5. (Coming soon)
+0. Exit
+Enter choice: 0
+Goodbye!

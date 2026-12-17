@@ -1,0 +1,72 @@
+Raw data shape: (17, 7)
+Missing values:
+ Order_ID      0
+Date          0
+Region        1
+Category      1
+Product       0
+Units_Sold    2
+Unit_Price    1
+dtype: int64 
+
+After removing duplicates: (15, 7)
+
+Cleaned data:
+  Order_ID       Date Region    Category Product  Units_Sold  Unit_Price  Total_Sales
+     1001 2026-11-01  North Electronics   Phone         5.0     15000.0      75000.0
+     1002 2026-11-02  South    Clothing   Shirt        10.0       800.0       8000.0
+     1003 2026-11-03   East     Grocery    Rice        50.0        60.0       3000.0
+     1004 2026-11-04   West Electronics  Laptop         2.0     55000.0     110000.0
+     1005 2026-11-05  North    Clothing   Jeans         8.0      1500.0      12000.0
+     1006 2026-11-06  South     Grocery     Oil        30.0       150.0       4500.0
+     1007 2026-11-07   East Electronics  Tablet         4.0     20000.0      80000.0
+     1008 2026-11-08   West    Clothing  Jacket         6.0      3000.0      18000.0
+     1009 2026-11-09  North     Grocery   Sugar        40.0        45.0       1800.0
+     1010 2026-11-10  South Electronics  Camera         9.5     30000.0     285000.0
+     1011 2026-11-11  North    Clothing   Shoes        12.0      2000.0      24000.0
+     1012 2026-11-12   West    Clothing   Flour        25.0        40.0       1000.0
+     1013 2026-11-13  North Electronics Speaker         7.0      4000.0      28000.0
+     1014 2026-11-14  South    Clothing   Saree         9.0      2500.0      22500.0
+     1015 2026-11-15   East     Grocery     Tea        35.0      2250.0      78750.0
+
+loc  -> Electronics orders:
+     Order_ID  Product  Total_Sales
+0       1001    Phone      75000.0
+3       1004   Laptop     110000.0
+6       1007   Tablet      80000.0
+9       1010   Camera     285000.0
+12      1013  Speaker      28000.0
+
+iloc -> first 3 rows, first 4 columns:
+    Order_ID       Date Region     Category
+0      1001 2026-11-01  North  Electronics
+1      1002 2026-11-02  South     Clothing
+2      1003 2026-11-03   East      Grocery
+
+Grouped by Region:
+              sum          mean  count
+Region                               
+East    161750.0  53916.666667      3
+North   140800.0  28160.000000      5
+South   320000.0  80000.000000      4
+West    129000.0  43000.000000      3
+
+Grouped by Category:
+                   sum      mean  count
+Category                              
+Clothing      85500.0   14250.0      6
+Electronics  578000.0  115600.0      5
+Grocery       88050.0   22012.5      4
+
+describe():
+        Units_Sold    Unit_Price    Total_Sales
+count   15.000000     15.000000      15.000000
+mean    16.833333   9089.666667   50103.333333
+std     15.139431  15477.868124   73837.728613
+min      2.000000     40.000000    1000.000000
+25%      6.500000    475.000000    6250.000000
+50%      9.500000   2250.000000   22500.000000
+75%     27.500000   9500.000000   76875.000000
+max     50.000000  55000.000000  285000.000000
+
+Saved cleaned_sales.csv

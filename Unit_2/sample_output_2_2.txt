@@ -1,0 +1,38 @@
+
+===== TOOLKIT =====
+1. Recursive functions
+2. Arguments & scope demo
+3. Lambda/map/filter pipeline
+0. Exit
+Choice: n for Fibonacci: Fibonacci series: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+n for factorial: 5! = 120
+List for sum (space separated): Recursive sum: 15.0
+Sorted list for binary search: Target: Found at index 3
+
+===== TOOLKIT =====
+1. Recursive functions
+2. Arguments & scope demo
+3. Lambda/map/filter pipeline
+0. Exit
+Choice: Hello, Asha!
+Namaste, Ravi!
+Hi, Meera?
+  Inside function: I am local | global operations_count = 7
+  Operations so far: 7
+
+===== TOOLKIT =====
+1. Recursive functions
+2. Arguments & scope demo
+3. Lambda/map/filter pipeline
+0. Exit
+Choice: Enter numbers: Discount % to apply: Without negatives: [12.0, 7.0, 8.0, 20.0, 15.0]
+Evens only       : [12.0, 8.0, 20.0]
+After 10.0% discount: [10.8, 6.3, 7.2, 18.0, 13.5]
+Squared values   : [144.0, 49.0, 64.0, 400.0, 225.0]
+
+===== TOOLKIT =====
+1. Recursive functions
+2. Arguments & scope demo
+3. Lambda/map/filter pipeline
+0. Exit
+Choice: Total operations executed: 8

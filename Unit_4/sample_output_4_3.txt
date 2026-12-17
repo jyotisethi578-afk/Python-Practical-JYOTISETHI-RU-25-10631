@@ -1,0 +1,27 @@
+
+Shape: (30, 4) | Weekly view shape: (3, 10, 4)
+Column medians used for replacement: [607.0 535.0 584.0 370.0]
+Invalid cells replaced: 3
+
+--- Row-wise (per day) ---
+Sum of first 5 days : [2067. 1661. 1815. 1647. 2163.]
+Mean of first 5 days: [516.75 415.25 453.75 411.75 540.75]
+Best store on first 5 days (argmax): [2 2 0 1 1]
+
+--- Column-wise (per store) ---
+Sum : [17914. 15627. 18394. 13130.]
+Mean: [597.13 520.9  613.13 437.67]
+Std : [248.69 246.08 260.48 247.79]
+Best day per store (argmax): [12 17 27 12]
+
+Block 2, Store C values: [575. 786. 343. 584. 940. 700. 876. 439. 527. 305.]
+First 3 days of Store A & B:
+ [[202. 535.]
+ [206. 535.]
+ [714. 221.]]
+
+90th percentile = 915.30; outliers (12): [960. 971. 956. 975. 931. 918. 940. 997. 971. 921. 962. 978.]
+
+Percentage share on Day 1: [ 9.77 25.88 46.44 17.9 ]
+Day 1 with 18% tax       : [ 238.36  631.3  1132.8   436.6 ]
+Normalized (z-score) Day 1: [-1.59  0.06  1.33 -0.27]

@@ -1,0 +1,58 @@
+Number of students: 4
+
+--- Student 1 ---
+Roll no: 101
+Name: Aditi
+Marks in subject 1 (out of 100): 95
+Marks in subject 2 (out of 100): 92
+Marks in subject 3 (out of 100): 88
+Marks in subject 4 (out of 100): 90
+
+--- Student 2 ---
+Roll no: 102
+Name: Rahul
+Marks in subject 1 (out of 100): 85
+Marks in subject 2 (out of 100): 78
+Marks in subject 3 (out of 100): 82
+Marks in subject 4 (out of 100): 80
+
+--- Student 3 ---
+Roll no: 103
+Name: Priya
+Marks in subject 1 (out of 100): 65
+Marks in subject 2 (out of 100): 70
+Marks in subject 3 (out of 100): 75
+Marks in subject 4 (out of 100): 60
+
+--- Student 4 ---
+Roll no: 104
+Name: Aman
+Marks in subject 1 (out of 100): 35
+Marks in subject 2 (out of 100): 45
+Marks in subject 3 (out of 100): 50
+Marks in subject 4 (out of 100): 55
+
+Roll  Name             Total   Perc%  Grade
+-------------------------------------------
+101   Aditi            365.0   91.25      A
+102   Rahul            325.0   81.25      B
+103   Priya            270.0   67.50      C
+104   Aman             185.0   46.25      D
+
+Class Topper : Aditi (91.25%)
+Lowest Scorer: Aman (46.25%)
+
+Subject-wise averages:
+  Subject 1: 70.00
+  Subject 2: 71.25
+  Subject 3: 73.75
+  Subject 4: 71.25
+
+Students passing all subjects: 3
+
+Ranked (by percentage):
+  1. Aditi
+  2. Rahul
+  3. Priya
+  4. Aman
+Ranked tuple: ('Aditi', 'Rahul', 'Priya', 'Aman')

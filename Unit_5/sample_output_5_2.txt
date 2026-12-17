@@ -1,0 +1,28 @@
+Student  Maths  Physics  Chemistry  English  Computer  Total  Percentage Grade
+    S01     59       38         91       35        56    279        55.8     D
+    S02     54       76         45       56        73    304        60.8     C
+    S03     55       79         74       49        61    318        63.6     C
+    S04     57       37         98       95        36    323        64.6     C
+    S05     86       64         59       97        42    348        69.6     C
+    S06     78       68         83       72        55    356        71.2     B
+    S07     84       56         63       89        35    327        65.4     C
+    S08     99       53         98       72        91    413        82.6     B
+    S09     91       72         81       68        36    348        69.6     C
+    S10     51       67         51       53        90    312        62.4     C
+
+Subject averages:
+ Maths        65.46
+Physics      66.96
+Chemistry    69.71
+English      70.46
+Computer     64.50
+dtype: float64
+
+Grade distribution:
+ Grade
+B     8.0
+C    13.0
+D     3.0
+Name: count, dtype: float64
+
+Saved bar_chart.png, pie_chart.png, histogram.png

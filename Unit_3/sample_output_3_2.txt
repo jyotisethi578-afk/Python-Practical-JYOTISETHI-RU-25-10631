@@ -1,0 +1,13 @@
+============================================================
+        MONTHLY PAYROLL REPORT
+============================================================
+ID    Name        Dept        Type            Salary
+------------------------------------------------------------
+101   Dr. Sharma  CSE         Full-Time     95,000.00
+102   Prof. Verma Maths       Full-Time     86,500.00
+201   Anita       Physics     Part-Time     40,000.00
+202   Rohit       English     Part-Time     27,000.00
+301   Kiran       CSE         Intern         9,000.00
+302   Neha        Library     Intern         6,000.00
+------------------------------------------------------------
+TOTAL EXPENDITURE                         263,500.00

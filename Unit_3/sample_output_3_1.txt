@@ -1,0 +1,62 @@
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 1
+New 6-digit account number: 123456
+Holder name: Jyoti
+Opening balance: 10000
+Account created.
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 1
+New 6-digit account number: 654321
+Holder name: Rahul
+Opening balance: 5000
+Account created.
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 2
+Account no: 123456
+Amount: 2000
+Deposit successful.
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 3
+Account no: 654321
+Amount: 1000
+Withdrawal successful.
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 4
+From account: 123456
+To account: 654321
+Amount: 3000
+Transfer successful.
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 5
+Account no: 123456
+[123456] Jyoti - Balance: 9000.00
+  - Account opened with 10000.00
+  - Deposited 2000.00
+  - Transferred 3000.00 to 654321
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 5
+Account no: 654321
+[654321] Rahul - Balance: 7000.00
+  - Account opened with 5000.00
+  - Withdrew 1000.00
+  - Received 3000.00 from 123456
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 6
+New rate %: 5
+Interest rate is now 5.0
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 7
+[123456] Jyoti - Balance: 9000.00
+[654321] Rahul - Balance: 7000.00
+Total accounts: 2 | Interest: 5.0%
+
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Details/History 6.Set interest rate 7.List all 0.Exit
+Choice: 0

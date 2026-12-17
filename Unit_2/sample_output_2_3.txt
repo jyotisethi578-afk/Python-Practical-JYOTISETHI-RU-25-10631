@@ -1,0 +1,59 @@
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 1
+Enter number: 20
+Enter second number: 10
+Result = 30.0
+[Audit] attempted=1, successful=1, failed=0
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 2
+Enter number: 20
+Enter second number: 5
+Result = 15.0
+[Audit] attempted=2, successful=2, failed=0
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 4
+Enter number: 20
+Enter second number: 0
+ZeroDivisionError: cannot divide by zero
+[Audit] attempted=3, successful=2, failed=1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 5
+Enter number: 2
+Enter second number: 3
+Result = 8.0
+[Audit] attempted=4, successful=3, failed=1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 6
+Enter number: 25
+Result = 5.0
+[Audit] attempted=5, successful=4, failed=1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 7
+Enter number: 100
+Result = 2.0
+[Audit] attempted=6, successful=5, failed=1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 8
+Enter number: 30
+Result = 0.49999999999999994
+[Audit] attempted=7, successful=6, failed=1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 11
+History:
+  1. {'op': 'add', 'a': 20.0, 'b': 10.0, 'result': 30.0}
+  2. {'op': 'sub', 'a': 20.0, 'b': 5.0, 'result': 15.0}
+  3. {'op': 'pow', 'a': 2.0, 'b': 3.0, 'result': 8.0}
+  4. {'op': 'sqrt', 'a': 25.0, 'b': None, 'result': 5.0}
+  5. {'op': 'log', 'a': 100.0, 'b': None, 'result': 2.0}
+  6. {'op': 'sin', 'a': 30.0, 'b': None, 'result': 0.49999999999999994}
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log10 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 0
+Calculator closed. Total valid calculations: 6
